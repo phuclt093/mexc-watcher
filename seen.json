@@ -85,7 +85,7 @@
     "17827791539872": "MEXC Kickstarter: Vote for BTC to Win Free 0.4 BTC Airdrops"
   },
   "initialized": true,
-  "updated_at": "2026-11-28T20:55:54Z",
+  "updated_at": "2026-11-29T01:48:26Z",
   "titles": {
     "first in market mexc kickstarter vote noma noma to win free 50 000 usdt airdrops": 1793376142.78805,
     "voting result and listing arrangement for noma noma kickstarter": 1793444775.8480666,
@@ -113,14 +113,15 @@
       "MEXC Launchpool": {
         "zero": 0,
         "notified": false,
-        "fail": 3,
+        "fail": 4,
         "fail_notified": false
       },
       "MEXC Kickstarter": {
         "zero": 0,
         "notified": false,
-        "fail": 5,
-        "fail_notified": false
+        "fail": 6,
+        "fail_notified": true,
+        "next_try": 1795920504.508125
       },
       "HTX Earn": {
         "zero": 0,
@@ -139,10 +140,11 @@
         "notified": false
       },
       "MEXC New Listings": {
-        "fail": 5,
-        "fail_notified": false,
+        "fail": 6,
+        "fail_notified": true,
         "zero": 0,
-        "notified": false
+        "notified": false,
+        "next_try": 1795920504.508125
       }
     },
     "fail_streak": 0,
