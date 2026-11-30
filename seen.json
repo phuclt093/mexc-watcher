@@ -85,7 +85,7 @@
     "17827791539872": "MEXC Kickstarter: Vote for BTC to Win Free 0.4 BTC Airdrops"
   },
   "initialized": true,
-  "updated_at": "2026-11-29T18:08:44Z",
+  "updated_at": "2026-11-30T00:03:09Z",
   "titles": {
     "voting result and listing arrangement for noma noma kickstarter": 1793444775.8480666,
     "first in market mexc to list kor protocol kor in innovation zone with 3 333 333 kor 10 000 usdt airdrop rewards": 1793696105.840885,
@@ -112,16 +112,15 @@
       "MEXC Launchpool": {
         "zero": 0,
         "notified": false,
-        "fail": 6,
+        "fail": 7,
         "fail_notified": true,
-        "next_try": 1795979323.8598688
+        "next_try": 1796000589.1642344
       },
       "MEXC Kickstarter": {
         "zero": 0,
         "notified": false,
-        "fail": 8,
-        "fail_notified": true,
-        "next_try": 1795979323.8598688
+        "fail": 0,
+        "fail_notified": false
       },
       "HTX Earn": {
         "zero": 0,
@@ -140,11 +139,11 @@
         "notified": false
       },
       "MEXC New Listings": {
-        "fail": 8,
+        "fail": 9,
         "fail_notified": true,
         "zero": 0,
         "notified": false,
-        "next_try": 1795979323.8598688
+        "next_try": 1796000589.1642344
       }
     },
     "fail_streak": 0,
