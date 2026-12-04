@@ -85,7 +85,7 @@
     "17827791539872": "MEXC Kickstarter: Vote for BTC to Win Free 0.4 BTC Airdrops"
   },
   "initialized": true,
-  "updated_at": "2026-12-04T15:42:10Z",
+  "updated_at": "2026-12-04T22:44:39Z",
   "titles": {
     "first in market mexc kickstarter vote valuex chain vlx to win free 227 273 vlx airdrops": 1794003841.3777933,
     "voting result and listing arrangement for valuex chain vlx kickstarter": 1794092142.4084413,
@@ -110,13 +110,13 @@
       "MEXC Launchpool": {
         "zero": 0,
         "notified": false,
-        "fail": 2,
+        "fail": 0,
         "fail_notified": false
       },
       "MEXC Kickstarter": {
         "zero": 0,
         "notified": false,
-        "fail": 1,
+        "fail": 0,
         "fail_notified": false
       },
       "HTX Earn": {
@@ -136,7 +136,7 @@
         "notified": false
       },
       "MEXC New Listings": {
-        "fail": 2,
+        "fail": 0,
         "fail_notified": false,
         "zero": 0,
         "notified": false
