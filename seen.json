@@ -85,7 +85,7 @@
     "17827791539872": "MEXC Kickstarter: Vote for BTC to Win Free 0.4 BTC Airdrops"
   },
   "initialized": true,
-  "updated_at": "2026-12-07T00:43:33Z",
+  "updated_at": "2026-12-07T09:02:07Z",
   "titles": {
     "voting result and listing arrangement for valuex chain vlx kickstarter": 1794092142.4084413,
     "kumining black friday mine more get more": 1794861504.7877207,
@@ -109,13 +109,13 @@
       "MEXC Launchpool": {
         "zero": 0,
         "notified": false,
-        "fail": 2,
+        "fail": 3,
         "fail_notified": false
       },
       "MEXC Kickstarter": {
         "zero": 0,
         "notified": false,
-        "fail": 0,
+        "fail": 1,
         "fail_notified": false
       },
       "HTX Earn": {
@@ -135,7 +135,7 @@
         "notified": false
       },
       "MEXC New Listings": {
-        "fail": 2,
+        "fail": 3,
         "fail_notified": false,
         "zero": 0,
         "notified": false
