@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-09T18:14:53Z",
+ "updated_at": "2026-12-10T07:41:59Z",
  "upcoming": [],
  "history": [
+  {
+   "id": "17827791540240",
+   "title": "CT Launchpool: Share 720,000 CT",
+   "url": "https://www.mexc.com/announcements/article/ct-launchpool-17827791540240",
+   "tag": "MEXC Launchpool",
+   "seen": 1796888518,
+   "ts": 1796904000,
+   "start": null,
+   "end": null,
+   "rewards": null
+  },
   {
    "id": "17827791539872",
    "title": "MEXC Kickstarter: Vote for BTC to Win Free 0.4 BTC Airdrops",
