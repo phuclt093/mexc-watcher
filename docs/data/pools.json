@@ -1,7 +1,29 @@
 {
- "updated_at": "2026-12-10T07:41:59Z",
+ "updated_at": "2026-12-11T00:41:12Z",
  "upcoming": [],
  "history": [
+  {
+   "id": "17827791540223",
+   "title": "First in Market: MEXC to List Gno.land (GNOT) in Innovation Zone with 1,351,500 GNOT & 20,000 USDT Airdrop+ Rewards",
+   "url": "https://www.mexc.com/announcements/article/first-in-market-17827791540223",
+   "tag": "MEXC Kickstarter",
+   "seen": 1796949671,
+   "ts": 1796817600,
+   "start": null,
+   "end": null,
+   "rewards": null
+  },
+  {
+   "id": "kc:364419",
+   "title": "KuMining Holidays: Mine Your Way Into 2027!",
+   "url": "https://www.kucoin.com/announcement/en-kumining-holidays-mine-your-way-into-2027?lang=en_US",
+   "tag": "KuCoin Launchpool",
+   "seen": 1796949618,
+   "ts": 1796900400.0,
+   "start": null,
+   "end": null,
+   "rewards": "100,000 USDT"
+  },
   {
    "id": "17827791540240",
    "title": "CT Launchpool: Share 720,000 CT",

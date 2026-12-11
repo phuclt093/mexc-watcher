@@ -83,14 +83,18 @@
     "17827791539625": "Voting Result and Listing Arrangement for ValueX Chain (VLX) Kickstarter",
     "kc:352892": "KuMining Black Friday: Mine More, Get More!",
     "17827791539872": "MEXC Kickstarter: Vote for BTC to Win Free 0.4 BTC Airdrops",
-    "17827791540240": "CT Launchpool: Share 720,000 CT"
+    "17827791540240": "CT Launchpool: Share 720,000 CT",
+    "kc:364419": "KuMining Holidays: Mine Your Way Into 2027!",
+    "17827791540223": "First in Market: MEXC to List Gno.land (GNOT) in Innovation Zone with 1,351,500 GNOT & 20,000 USDT Airdrop+ Rewards"
   },
   "initialized": true,
-  "updated_at": "2026-12-10T07:41:59Z",
+  "updated_at": "2026-12-11T00:41:12Z",
   "titles": {
     "kumining black friday mine more get more": 1794861504.7877207,
     "mexc kickstarter vote for btc to win free 0 4 btc airdrops": 1795227230.1180563,
-    "ct launchpool share 720 000 ct": 1796888518.4963245
+    "ct launchpool share 720 000 ct": 1796888518.4963245,
+    "kumining holidays mine your way into 2027": 1796949618.6528733,
+    "first in market mexc to list gno land gnot in innovation zone with 1 351 500 gnot 20 000 usdt airdrop rewards": 1796949671.55953
   },
   "agenda": {},
   "health": {
@@ -110,13 +114,13 @@
       "MEXC Launchpool": {
         "zero": 0,
         "notified": false,
-        "fail": 0,
+        "fail": 1,
         "fail_notified": false
       },
       "MEXC Kickstarter": {
         "zero": 0,
         "notified": false,
-        "fail": 2,
+        "fail": 0,
         "fail_notified": false
       },
       "HTX Earn": {
@@ -136,7 +140,7 @@
         "notified": false
       },
       "MEXC New Listings": {
-        "fail": 2,
+        "fail": 0,
         "fail_notified": false,
         "zero": 0,
         "notified": false
@@ -604,6 +608,28 @@
       "tag": "MEXC Launchpool",
       "seen": 1796888518,
       "ts": 1796904000,
+      "start": null,
+      "end": null,
+      "rewards": null
+    },
+    {
+      "id": "kc:364419",
+      "title": "KuMining Holidays: Mine Your Way Into 2027!",
+      "url": "https://www.kucoin.com/announcement/en-kumining-holidays-mine-your-way-into-2027?lang=en_US",
+      "tag": "KuCoin Launchpool",
+      "seen": 1796949618,
+      "ts": 1796900400.0,
+      "start": null,
+      "end": null,
+      "rewards": "100,000 USDT"
+    },
+    {
+      "id": "17827791540223",
+      "title": "First in Market: MEXC to List Gno.land (GNOT) in Innovation Zone with 1,351,500 GNOT & 20,000 USDT Airdrop+ Rewards",
+      "url": "https://www.mexc.com/announcements/article/first-in-market-17827791540223",
+      "tag": "MEXC Kickstarter",
+      "seen": 1796949671,
+      "ts": 1796817600,
       "start": null,
       "end": null,
       "rewards": null
