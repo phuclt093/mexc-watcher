@@ -85,16 +85,18 @@
     "17827791539872": "MEXC Kickstarter: Vote for BTC to Win Free 0.4 BTC Airdrops",
     "17827791540240": "CT Launchpool: Share 720,000 CT",
     "kc:364419": "KuMining Holidays: Mine Your Way Into 2027!",
-    "17827791540223": "First in Market: MEXC to List Gno.land (GNOT) in Innovation Zone with 1,351,500 GNOT & 20,000 USDT Airdrop+ Rewards"
+    "17827791540223": "First in Market: MEXC to List Gno.land (GNOT) in Innovation Zone with 1,351,500 GNOT & 20,000 USDT Airdrop+ Rewards",
+    "kc:367074": "Introducing GenLayer (GEN) on KuCoin GemPool!"
   },
   "initialized": true,
-  "updated_at": "2026-12-14T16:47:45Z",
+  "updated_at": "2026-12-15T13:04:15Z",
   "titles": {
     "kumining black friday mine more get more": 1794861504.7877207,
     "mexc kickstarter vote for btc to win free 0 4 btc airdrops": 1795227230.1180563,
     "ct launchpool share 720 000 ct": 1796888518.4963245,
     "kumining holidays mine your way into 2027": 1796949618.6528733,
-    "first in market mexc to list gno land gnot in innovation zone with 1 351 500 gnot 20 000 usdt airdrop rewards": 1796949671.55953
+    "first in market mexc to list gno land gnot in innovation zone with 1 351 500 gnot 20 000 usdt airdrop rewards": 1796949671.55953,
+    "introducing genlayer gen on kucoin gempool": 1797339854.8504086
   },
   "agenda": {},
   "health": {
@@ -114,16 +116,15 @@
       "MEXC Launchpool": {
         "zero": 0,
         "notified": false,
-        "fail": 7,
+        "fail": 8,
         "fail_notified": true,
-        "next_try": 1797270465.2925959
+        "next_try": 1797343422.531895
       },
       "MEXC Kickstarter": {
         "zero": 0,
         "notified": false,
-        "fail": 6,
-        "fail_notified": true,
-        "next_try": 1797270465.2925959
+        "fail": 0,
+        "fail_notified": false
       },
       "HTX Earn": {
         "zero": 0,
@@ -142,10 +143,11 @@
         "notified": false
       },
       "MEXC New Listings": {
-        "fail": 5,
-        "fail_notified": false,
+        "fail": 6,
+        "fail_notified": true,
         "zero": 0,
-        "notified": false
+        "notified": false,
+        "next_try": 1797343422.531895
       }
     },
     "fail_streak": 0,
@@ -635,6 +637,17 @@
       "start": null,
       "end": null,
       "rewards": null
+    },
+    {
+      "id": "kc:367074",
+      "title": "Introducing GenLayer (GEN) on KuCoin GemPool!",
+      "url": "https://www.kucoin.com/announcement/en-introducing-genlayer-gen-on-kucoin-gempool?lang=en_US",
+      "tag": "KuCoin Launchpool",
+      "seen": 1797339854,
+      "ts": 1797330900.0,
+      "start": null,
+      "end": null,
+      "rewards": "4,400,000 GEN"
     }
   ]
 }

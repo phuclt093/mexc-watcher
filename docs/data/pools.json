@@ -1,7 +1,18 @@
 {
- "updated_at": "2026-12-14T16:47:45Z",
+ "updated_at": "2026-12-15T13:04:15Z",
  "upcoming": [],
  "history": [
+  {
+   "id": "kc:367074",
+   "title": "Introducing GenLayer (GEN) on KuCoin GemPool!",
+   "url": "https://www.kucoin.com/announcement/en-introducing-genlayer-gen-on-kucoin-gempool?lang=en_US",
+   "tag": "KuCoin Launchpool",
+   "seen": 1797339854,
+   "ts": 1797330900.0,
+   "start": null,
+   "end": null,
+   "rewards": "4,400,000 GEN"
+  },
   {
    "id": "17827791540223",
    "title": "First in Market: MEXC to List Gno.land (GNOT) in Innovation Zone with 1,351,500 GNOT & 20,000 USDT Airdrop+ Rewards",
