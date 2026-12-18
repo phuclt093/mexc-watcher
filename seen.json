@@ -89,7 +89,7 @@
     "kc:367074": "Introducing GenLayer (GEN) on KuCoin GemPool!"
   },
   "initialized": true,
-  "updated_at": "2026-12-18T16:02:23Z",
+  "updated_at": "2026-12-18T20:26:41Z",
   "titles": {
     "mexc kickstarter vote for btc to win free 0 4 btc airdrops": 1795227230.1180563,
     "ct launchpool share 720 000 ct": 1796888518.4963245,
@@ -115,14 +115,14 @@
       "MEXC Launchpool": {
         "zero": 0,
         "notified": false,
-        "fail": 8,
+        "fail": 9,
         "fail_notified": true,
-        "next_try": 1797613343.5369613
+        "next_try": 1797629201.7721741
       },
       "MEXC Kickstarter": {
         "zero": 0,
         "notified": false,
-        "fail": 3,
+        "fail": 4,
         "fail_notified": false
       },
       "HTX Earn": {
@@ -142,7 +142,7 @@
         "notified": false
       },
       "MEXC New Listings": {
-        "fail": 2,
+        "fail": 3,
         "fail_notified": false,
         "zero": 0,
         "notified": false
