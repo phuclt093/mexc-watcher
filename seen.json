@@ -89,7 +89,7 @@
     "kc:367074": "Introducing GenLayer (GEN) on KuCoin GemPool!"
   },
   "initialized": true,
-  "updated_at": "2026-12-27T07:31:27Z",
+  "updated_at": "2026-12-27T14:46:35Z",
   "titles": {
     "ct launchpool share 720 000 ct": 1796888518.4963245,
     "kumining holidays mine your way into 2027": 1796949618.6528733,
@@ -114,13 +114,14 @@
       "MEXC Launchpool": {
         "zero": 0,
         "notified": false,
-        "fail": 5,
-        "fail_notified": false
+        "fail": 6,
+        "fail_notified": true,
+        "next_try": 1798386393.7758932
       },
       "MEXC Kickstarter": {
         "zero": 0,
         "notified": false,
-        "fail": 1,
+        "fail": 2,
         "fail_notified": false
       },
       "HTX Earn": {
