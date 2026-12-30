@@ -90,7 +90,7 @@
     "17827791540601": "VVIP Exclusive BTC Launchpool: Share $50,000 in BTC"
   },
   "initialized": true,
-  "updated_at": "2026-12-30T06:03:28Z",
+  "updated_at": "2026-12-30T14:08:01Z",
   "titles": {
     "ct launchpool share 720 000 ct": 1796888518.4963245,
     "kumining holidays mine your way into 2027": 1796949618.6528733,
@@ -125,13 +125,13 @@
       "MEXC Launchpool": {
         "zero": 0,
         "notified": false,
-        "fail": 0,
+        "fail": 1,
         "fail_notified": false
       },
       "MEXC Kickstarter": {
         "zero": 0,
         "notified": false,
-        "fail": 1,
+        "fail": 2,
         "fail_notified": false
       },
       "HTX Earn": {
@@ -151,7 +151,7 @@
         "notified": false
       },
       "MEXC New Listings": {
-        "fail": 1,
+        "fail": 2,
         "fail_notified": false,
         "zero": 0,
         "notified": false
