@@ -86,17 +86,28 @@
     "17827791540240": "CT Launchpool: Share 720,000 CT",
     "kc:364419": "KuMining Holidays: Mine Your Way Into 2027!",
     "17827791540223": "First in Market: MEXC to List Gno.land (GNOT) in Innovation Zone with 1,351,500 GNOT & 20,000 USDT Airdrop+ Rewards",
-    "kc:367074": "Introducing GenLayer (GEN) on KuCoin GemPool!"
+    "kc:367074": "Introducing GenLayer (GEN) on KuCoin GemPool!",
+    "17827791540601": "VVIP Exclusive BTC Launchpool: Share $50,000 in BTC"
   },
   "initialized": true,
-  "updated_at": "2026-12-29T18:57:12Z",
+  "updated_at": "2026-12-30T00:02:28Z",
   "titles": {
     "ct launchpool share 720 000 ct": 1796888518.4963245,
     "kumining holidays mine your way into 2027": 1796949618.6528733,
     "first in market mexc to list gno land gnot in innovation zone with 1 351 500 gnot 20 000 usdt airdrop rewards": 1796949671.55953,
-    "introducing genlayer gen on kucoin gempool": 1797339854.8504086
+    "introducing genlayer gen on kucoin gempool": 1797339854.8504086,
+    "vvip exclusive btc launchpool share 50 000 in btc": 1798588947.3608992
   },
-  "agenda": {},
+  "agenda": {
+    "17827791540601": {
+      "title": "VVIP Exclusive BTC Launchpool: Share $50,000 in BTC",
+      "url": "https://www.mexc.com/announcements/article/vvip-exclusive-btc-launchpool-17827791540601",
+      "tag": "MEXC Launchpool",
+      "start": 1798538400,
+      "end": 1799748000,
+      "sent": []
+    }
+  },
   "health": {
     "sources": {
       "KuCoin activities": {
@@ -114,14 +125,13 @@
       "MEXC Launchpool": {
         "zero": 0,
         "notified": false,
-        "fail": 14,
-        "fail_notified": true,
-        "next_try": 1798574232.0602174
+        "fail": 0,
+        "fail_notified": false
       },
       "MEXC Kickstarter": {
         "zero": 0,
         "notified": false,
-        "fail": 1,
+        "fail": 0,
         "fail_notified": false
       },
       "HTX Earn": {
@@ -645,6 +655,17 @@
       "start": null,
       "end": null,
       "rewards": "4,400,000 GEN"
+    },
+    {
+      "id": "17827791540601",
+      "title": "VVIP Exclusive BTC Launchpool: Share $50,000 in BTC",
+      "url": "https://www.mexc.com/announcements/article/vvip-exclusive-btc-launchpool-17827791540601",
+      "tag": "MEXC Launchpool",
+      "seen": 1798588947,
+      "ts": 1798545600,
+      "start": 1798538400,
+      "end": 1799748000,
+      "rewards": "1.1 BTC"
     }
   ]
 }

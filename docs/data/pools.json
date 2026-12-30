@@ -1,7 +1,27 @@
 {
- "updated_at": "2026-12-29T18:57:12Z",
- "upcoming": [],
+ "updated_at": "2026-12-30T00:02:28Z",
+ "upcoming": [
+  {
+   "id": "17827791540601",
+   "title": "VVIP Exclusive BTC Launchpool: Share $50,000 in BTC",
+   "tag": "MEXC Launchpool",
+   "url": "https://www.mexc.com/announcements/article/vvip-exclusive-btc-launchpool-17827791540601",
+   "start": 1798538400,
+   "end": 1799748000
+  }
+ ],
  "history": [
+  {
+   "id": "17827791540601",
+   "title": "VVIP Exclusive BTC Launchpool: Share $50,000 in BTC",
+   "url": "https://www.mexc.com/announcements/article/vvip-exclusive-btc-launchpool-17827791540601",
+   "tag": "MEXC Launchpool",
+   "seen": 1798588947,
+   "ts": 1798545600,
+   "start": 1798538400,
+   "end": 1799748000,
+   "rewards": "1.1 BTC"
+  },
   {
    "id": "kc:367074",
    "title": "Introducing GenLayer (GEN) on KuCoin GemPool!",
