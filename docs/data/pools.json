@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T01:23:31Z",
+ "updated_at": "2026-12-31T08:13:14Z",
  "upcoming": [
   {
    "id": "17827791540601",
@@ -11,6 +11,17 @@
   }
  ],
  "history": [
+  {
+   "id": "bg:12560603904774",
+   "title": "Bitget announcement on resuming BGB - Morph withdrawals",
+   "url": "https://www.bitget.com/support/articles/12560603904774",
+   "tag": "Bitget Support",
+   "seen": 1798704793,
+   "ts": 1798689210.128,
+   "start": null,
+   "end": null,
+   "rewards": null
+  },
   {
    "id": "17827791540601",
    "title": "VVIP Exclusive BTC Launchpool: Share $50,000 in BTC",

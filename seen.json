@@ -87,16 +87,18 @@
     "kc:364419": "KuMining Holidays: Mine Your Way Into 2027!",
     "17827791540223": "First in Market: MEXC to List Gno.land (GNOT) in Innovation Zone with 1,351,500 GNOT & 20,000 USDT Airdrop+ Rewards",
     "kc:367074": "Introducing GenLayer (GEN) on KuCoin GemPool!",
-    "17827791540601": "VVIP Exclusive BTC Launchpool: Share $50,000 in BTC"
+    "17827791540601": "VVIP Exclusive BTC Launchpool: Share $50,000 in BTC",
+    "bg:12560603904774": "Bitget announcement on resuming BGB - Morph withdrawals"
   },
   "initialized": true,
-  "updated_at": "2026-12-31T01:23:31Z",
+  "updated_at": "2026-12-31T08:13:14Z",
   "titles": {
     "ct launchpool share 720 000 ct": 1796888518.4963245,
     "kumining holidays mine your way into 2027": 1796949618.6528733,
     "first in market mexc to list gno land gnot in innovation zone with 1 351 500 gnot 20 000 usdt airdrop rewards": 1796949671.55953,
     "introducing genlayer gen on kucoin gempool": 1797339854.8504086,
-    "vvip exclusive btc launchpool share 50 000 in btc": 1798588947.3608992
+    "vvip exclusive btc launchpool share 50 000 in btc": 1798588947.3608992,
+    "bitget announcement on resuming bgb morph withdrawals": 1798704793.6883183
   },
   "agenda": {
     "17827791540601": {
@@ -125,13 +127,13 @@
       "MEXC Launchpool": {
         "zero": 0,
         "notified": false,
-        "fail": 3,
+        "fail": 0,
         "fail_notified": false
       },
       "MEXC Kickstarter": {
         "zero": 0,
         "notified": false,
-        "fail": 4,
+        "fail": 5,
         "fail_notified": false
       },
       "HTX Earn": {
@@ -151,7 +153,7 @@
         "notified": false
       },
       "MEXC New Listings": {
-        "fail": 4,
+        "fail": 0,
         "fail_notified": false,
         "zero": 0,
         "notified": false
@@ -666,6 +668,17 @@
       "start": 1798538400,
       "end": 1799748000,
       "rewards": "1.1 BTC"
+    },
+    {
+      "id": "bg:12560603904774",
+      "title": "Bitget announcement on resuming BGB - Morph withdrawals",
+      "url": "https://www.bitget.com/support/articles/12560603904774",
+      "tag": "Bitget Support",
+      "seen": 1798704793,
+      "ts": 1798689210.128,
+      "start": null,
+      "end": null,
+      "rewards": null
     }
   ]
 }
