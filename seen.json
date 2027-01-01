@@ -91,7 +91,7 @@
     "bg:12560603904774": "Bitget announcement on resuming BGB - Morph withdrawals"
   },
   "initialized": true,
-  "updated_at": "2027-01-01T18:16:53Z",
+  "updated_at": "2027-01-01T23:44:43Z",
   "titles": {
     "ct launchpool share 720 000 ct": 1796888518.4963245,
     "kumining holidays mine your way into 2027": 1796949618.6528733,
@@ -127,8 +127,9 @@
       "MEXC Launchpool": {
         "zero": 0,
         "notified": false,
-        "fail": 5,
-        "fail_notified": false
+        "fail": 6,
+        "fail_notified": true,
+        "next_try": 1798850682.6445143
       },
       "MEXC Kickstarter": {
         "zero": 0,
@@ -153,7 +154,7 @@
         "notified": false
       },
       "MEXC New Listings": {
-        "fail": 3,
+        "fail": 4,
         "fail_notified": false,
         "zero": 0,
         "notified": false
